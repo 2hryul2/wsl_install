@@ -1,0 +1,13 @@
+# Downloaded/offline binary assets (keep local, do not commit)
+wsl-airgap-bundle/windows/runtime/*.msi
+wsl-airgap-bundle/windows/runtime/*.msix
+wsl-airgap-bundle/windows/runtime/*.msixbundle
+wsl-airgap-bundle/linux/ubuntu-rootfs.tar.gz
+wsl-airgap-bundle/linux/packages/*.deb
+
+# Optional checksum or large bundle artifacts
+wsl-airgap-bundle/linux/SHA256SUMS
+
+# Keep directory placeholders
+!wsl-airgap-bundle/windows/runtime/.gitkeep
+!wsl-airgap-bundle/linux/packages/.gitkeep
